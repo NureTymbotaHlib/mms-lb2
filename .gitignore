@@ -1,0 +1,10 @@
+.venv/
+models/
+__pycache__/
+*.zip
+*.part
+*.avi
+*_err.txt
+.DS_Store
+ЛБ2_план.md
+ММС_Методичні_*.docx

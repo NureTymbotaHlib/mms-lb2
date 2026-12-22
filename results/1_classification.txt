@@ -1,0 +1,6 @@
+Класифікація зображення image1.jpg (ResNet)
+convertible : 52.58
+sports_car : 37.66
+pickup : 3.03
+car_wheel : 1.81
+minivan : 1.77

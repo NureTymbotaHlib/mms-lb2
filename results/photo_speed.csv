@@ -1,0 +1,6 @@
+﻿detection_speed;Час, с;Об'єктів;Класи
+normal;0.406;27;car 17, truck 8, bus 2
+fast;0.32;23;car 16, truck 5, bus 2
+faster;0.217;17;car 14, bus 2, traffic light 1
+fastest;0.219;11;car 10, bus 1
+flash;0.298;12;car 11, bus 1

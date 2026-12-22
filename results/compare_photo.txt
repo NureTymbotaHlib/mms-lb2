@@ -1,0 +1,13 @@
+Вплив minimum_percentage_probability (detection_speed = normal)
+ 10 % | об'єктів:  33 | середня ймовірність:  57.1 % | car 20, truck 8, bus 4, person 1
+ 30 % | об'єктів:  27 | середня ймовірність:  65.1 % | car 17, truck 8, bus 2
+ 50 % | об'єктів:  17 | середня ймовірність:  80.8 % | car 12, truck 4, bus 1
+ 70 % | об'єктів:  13 | середня ймовірність:  88.1 % | car 10, truck 3
+ 90 % | об'єктів:   7 | середня ймовірність:  94.4 % | car 7
+
+Вплив detection_speed (minimum_percentage_probability = 30)
+normal  | час:  0.406 с | об'єктів:  27 | car 17, truck 8, bus 2
+fast    | час:  0.320 с | об'єктів:  23 | car 16, truck 5, bus 2
+faster  | час:  0.217 с | об'єктів:  17 | car 14, bus 2, traffic light 1
+fastest | час:  0.219 с | об'єктів:  11 | car 10, bus 1
+flash   | час:  0.298 с | об'єктів:  12 | car 11, bus 1
